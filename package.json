@@ -54,7 +54,7 @@
     "build:all": "node build/pack.js && node build/pack.js --full && node build/msix.js"
   },
   "devDependencies": {
-    "electron": "^33.4.11",
+    "electron": "^42.11.16",
     "electron-builder": "^26.18.0"
   },
   "dependencies": {
